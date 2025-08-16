@@ -1,0 +1,181 @@
+html{
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    font-family: sans-serif
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-image: url('BackGround.jpg'); 
+  background-size: cover;        
+  background-repeat: no-repeat;   
+  background-position: center;    
+
+}
+
+body{
+    margin: 0;
+    font-family: 'Chewy', cursive;
+    background : linear-gradient(to bottom, #ccd0cf,#96a4a7, #4a5c69, #253745, #10202d, #03141b );
+    color : rgb(255, 255, 255);
+
+
+}
+
+#Header-Bar{
+    background-color: rgb(22, 22, 24);
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid rgb(255, 255, 255)
+    
+}
+
+#Header-Tag{
+    padding-left: 4%;
+}
+
+#Sign-Out-Container{
+    padding: 2%
+}
+
+#Sign-Btn{
+    width: 150px;
+    padding: 4%;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px white;
+}
+
+#Personal-Container-Header {
+    display: flex;
+    flex-direction: row; 
+    align-items: center;    
+ 
+
+    justify-content: space-between;
+    width: 80%;            
+}
+
+#Update-Btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 20px;
+    border: none;
+    transition: 0.5s ease-out;
+}
+
+#Update-Btn:hover{
+    background-color: #253745;
+    color: white;
+    box-shadow: 0px 0px 20px white;
+    transition: 0.5s ease-out;
+}
+
+#Personal-Value-Container{
+    padding-top: 3%;
+
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    
+    width: 100%;
+}
+
+#Personal-Sub-Container{
+   
+    width: 80%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#P-Container{
+    margin: 30px;
+
+    width: 23%;
+    height: 150px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 20px 20px 50px #03141b;
+    color: #03141b;
+}
+
+
+#Dialogue-Container{
+    position: fixed;
+    font-size: 25px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+   
+}
+
+#Sub-Dialogue-Container {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%); /* perfectly center */
+    background-color: #03141b;
+    opacity: 0.9;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    width: 400px;
+    max-width: 90%;
+}
+
+
+.Hide {
+    display: none;
+}
+
+.Display {
+    display: flex; /* keeps flex centering */
+}
+
+
+.input{
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.Input-Box-Buttons{
+    border-radius: 20px;
+    padding: 10px;
+    border: none;
+    background-color: #ccd0cf;
+    box-shadow: 0px 0px 20px white;
+    transition: 0.5s ease-out;
+}
+
+.Input-Box-Buttons:hover{
+    background-color: #253745;
+    box-shadow: white;
+    color: white;
+    transition: 0.5s ease-out;
+}
+
+#NetWorth{
+    text-align: center;
+    color: #03141b;
+}
+
+@media screen and (max-width : 600px) {
+    #Header-Bar{
+        width: 100%;
+    }
+
+    #Personal-Value-Container{
+        width: 100%;
+    }
+
+    #Dialogue-Container{
+        width: 100%;
+    }
+}
